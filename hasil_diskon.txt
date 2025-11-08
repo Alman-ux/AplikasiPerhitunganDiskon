@@ -1,0 +1,7 @@
+=== HASIL PERHITUNGAN DISKON ===
+Kategori: Elektronik
+Harga Awal: 100000
+Diskon: 10.0%
+Potongan: 10000.00
+Total Bayar: 90000.00
+------------------------------------
